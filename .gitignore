@@ -1,0 +1,48 @@
+# --- Internal intel (not for publication) ---
+research.md
+
+# --- Dependencies ---
+node_modules/
+.pnpm-store/
+
+# --- Build output ---
+dist/
+build/
+*.tsbuildinfo
+
+# --- Caches ---
+.turbo/
+.cache/
+.debug/
+
+# --- Test / coverage ---
+coverage/
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+.last-run.json
+
+# --- Rust (Tailwind oxide engine, if forked) ---
+target/
+*.rs.bk
+
+# --- Env ---
+.env
+.env.*
+!.env.example
+
+# --- Logs ---
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# --- Editor / OS ---
+.DS_Store
+.DS_STORE
+Thumbs.db
+*.swp
+.vscode/
+.idea/
